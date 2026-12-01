@@ -137,4 +137,4 @@ Default CI (`.github/workflows/ci.yml`) runs `pnpm run check` and `pnpm run buil
 
 - Code & template: [MIT License](LICENSE).
 - Fonts: [Archivo](public/fonts/Archivo-OFL.txt) (Omnibus-Type) and [Martian Mono](public/fonts/MartianMono-OFL.txt) (Evil Martians), self-hosted Latin subsets under the SIL Open Font License 1.1.
-- Created by [Arpit Agrawal](https://arpitagrawal.dev) — originally built for his personal website.
+- Created by [Arpit Agrawal](https://arpitagrawal.dev)
